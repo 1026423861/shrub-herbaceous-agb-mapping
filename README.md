@@ -17,23 +17,3 @@ Python 3.10 or later is recommended.
 ```bash
 python -m pip install -r requirements.txt
 ```
-
-## Execution Order
-
-Run the scripts in folder order:
-
-1. Fit the grass PLSR model.
-2. Fit the shrub DCVI model.
-3. Run `03_run_plot_pipeline.py` to produce the 10 m AGB and satellite predictor tables.
-4. Run the satellite-scale XGBoost model.
-
-The main plot-level outputs are:
-
-- `shrub_individual_agb.csv`
-- `grass_agb_by_1m.csv`
-- `pixel_agb_10m.csv`
-- `pixel_agb_10m.gpkg`
-- `pixel_agb_10m.tif`
-- `satellite_agb_training_table.csv`
-- `satellite_agb_training_table.xlsx`
-- `satellite_agb_diagnostics.csv`
